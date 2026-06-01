@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Občerstvení na Břetislavce – pohodová hospůdka v Praze-Dejvice. Buřty, hranolky, nakládané pochutiny a skvělá atmosféra.">
+
+    <title>Občerstvení na Břetislavce | Praha – Dejvice</title>
+
+    <!-- Google Fonts: Playfair Display (nadpisy) + Lato (text) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- navigace -->
+    <header class="site-header" id="site-header">
+        <nav class="navbar" aria-label="Hlavní navigace">
+
+            <a href="#hero" class="logo">
+                <span class="logo-icon">🍺</span>
+                <span class="logo-text">Na Břetislavce</span>
+            </a>
+
+            <!-- hamburger tlačítko pro mobil -->
+            <button class="nav-toggle" id="navToggle" aria-label="Otevřít menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks" role="list">
+                <li><a href="#about"   class="nav-link">O nás</a></li>
+                <li><a href="#menu"    class="nav-link">Jídelní lístek</a></li>
+                <li><a href="#gallery" class="nav-link">Galerie</a></li>
+                <li><a href="#contact" class="nav-link">Kontakt</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- hero sekce – úvodní obrazovka -->
+        <section class="hero" id="hero">
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+                <p class="hero-subtitle">Hospůdka v srdci Dejvic</p>
+                <h1 class="hero-title">Občerstvení<br>na Břetislavce</h1>
+                <p class="hero-description">
+                    Vítejte u nás – místo, kde čas plyne pomaleji
+                    a každý buřt chutná nejlíp.
+                </p>
+                <a href="#menu" class="btn btn-primary">Zobrazit menu</a>
+            </div>
+
+            <!-- SVG vlna odděluje hero od další sekce -->
+            <div class="hero-wave" aria-hidden="true">
+                <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                    <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#f5f0e8"/>
+                </svg>
+            </div>
+        </section>
+
+
+        <!-- sekce o nás -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-grid">
+
+                    <div class="about-text">
+                        <span class="section-label">Kdo jsme</span>
+                        <h2 class="section-title">Pohodové místo<br>pro každého</h2>
+                        <p>
+                            Jsme rodinný hostinec s duší pražské čtvrti. Najdete nás v klidných
+                            Dejvicích, kde si užijete přátelskou atmosféru bez zbytečného shonu.
+                        </p>
+                        <p>
+                            Nabízíme tradiční českou hospodskou kuchyni – poctivé buřty,
+                            nakládané pochutiny a vše, co k dobré hospodě patří. Přijďte si
+                            sednout, odpočinout a dát si něco dobrého.
+                        </p>
+
+                        <div class="about-features">
+                            <div class="feature">
+                                <span class="feature-icon" aria-hidden="true">🏠</span>
+                                <span>Rodinný podnik</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon" aria-hidden="true">🍻</span>
+                                <span>Přátelská atmosféra</span>
+                            </div>
+                            <div class="feature">
+                                <span class="feature-icon" aria-hidden="true">📍</span>
+                                <span>Praha – Dejvice</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-image-wrap">
+                        <img
+                            src="images/zahradka 2 - galerie.jpg"
+                            alt="Zahrádka hospůdky Na Břetislavce"
+                            class="about-image"
+                            loading="lazy"
+                        >
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- jídelní lístek -->
+        <section class="menu" id="menu">
+            <div class="container">
+
+                <span class="section-label">Co u nás dáte</span>
+                <h2 class="section-title">Jídelní lístek</h2>
+                <p class="section-description">
+                    Vše čerstvě připravené – tradiční hospodská nabídka bez zbytečností.
+                </p>
+
+                <div class="menu-categories">
+
+                    <div class="menu-category">
+                        <h3 class="category-title">
+                            <span aria-hidden="true">🌡️</span> Teplé pokrmy
+                        </h3>
+                        <ul class="menu-list" role="list">
+                            <li class="menu-item">
+                                <div class="menu-item-info">
+                                    <span class="menu-item-name">Buřt na černém pivu</span>
+                                    <span class="menu-item-desc">1 ks, s pečivem</span>
+                                </div>
+                                <span class="menu-item-price">69 Kč</span>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item-info">
+                                    <span class="menu-item-name">Hranolky se sýrem</span>
+                                    <span class="menu-item-desc">200 g, s tatarkou a kečupem</span>
+                                </div>
+                                <span class="menu-item-price">69 Kč</span>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item-info">
+                                    <span class="menu-item-name">Krokety se sýrem</span>
+                                    <span class="menu-item-desc">200 g, s tatarkou a kečupem</span>
+                                </div>
+                                <span class="menu-item-price">69 Kč</span>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item-info">
+                                    <span class="menu-item-name">Párek v rohlíku</span>
+                                    <span class="menu-item-desc">1 ks, kečup nebo hořčice</span>
+                                </div>
+                                <span class="menu-item-price">50 Kč</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="menu-category">
+                        <h3 class="category-title">
+                            <span aria-hidden="true">🧅</span> Nakládané pochutiny
+                        </h3>
+                        <ul class="menu-list" role="list">
+                            <li class="menu-item">
+                                <div class="menu-item-info">
+                                    <span class="menu-item-name">Utopenec</span>
+                                    <span class="menu-item-desc">1 ks, s pečivem</span>
+                                </div>
+                                <span class="menu-item-price">69 Kč</span>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item-info">
+                                    <span class="menu-item-name">Nakládaný hermelín</span>
+                                    <span class="menu-item-desc">1 ks / 120 g, s pečivem</span>
+                                </div>
+                                <span class="menu-item-price">99 Kč</span>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item-info">
+                                    <span class="menu-item-name">Tlačenka</span>
+                                    <span class="menu-item-desc">100 g, s cibulí a octem</span>
+                                </div>
+                                <span class="menu-item-price">59 Kč</span>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item-info">
+                                    <span class="menu-item-name">Matesy s cibulí</span>
+                                    <span class="menu-item-desc">100 g</span>
+                                </div>
+                                <span class="menu-item-price">59 Kč</span>
+                            </li>
+                            <li class="menu-item">
+                                <div class="menu-item-info">
+                                    <span class="menu-item-name">Pepřenky</span>
+                                    <span class="menu-item-desc">100 g</span>
+                                </div>
+                                <span class="menu-item-price">59 Kč</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- doplňky přes celou šířku -->
+                    <div class="menu-category menu-category--small">
+                        <h3 class="category-title">
+                            <span aria-hidden="true">🍞</span> Doplňky
+                        </h3>
+                        <ul class="menu-list" role="list">
+                            <li class="menu-item">
+                                <div class="menu-item-info">
+                                    <span class="menu-item-name">Pečivo</span>
+                                    <span class="menu-item-desc">1 ks</span>
+                                </div>
+                                <span class="menu-item-price">4 Kč</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- fotogalerie -->
+        <section class="gallery" id="gallery">
+            <div class="container">
+
+                <span class="section-label">Podívejte se k nám</span>
+                <h2 class="section-title">Galerie</h2>
+                <p class="section-description">Atmosféra hospůdky Na Břetislavce</p>
+
+                <div class="gallery-grid">
+
+                    <!-- velký obrázek zabírá 2 řádky -->
+                    <div class="gallery-item gallery-item--large">
+                        <img src="images/zahradka 1 - galerie.jpg"
+                             alt="Zahrádka hospůdky Na Břetislavce" loading="lazy">
+                        <div class="gallery-overlay"><span>Naše zahrádka</span></div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="images/utopenec - galerie.jpg"
+                             alt="Utopenec – klasická hospodská pochutina" loading="lazy">
+                        <div class="gallery-overlay"><span>Utopenec</span></div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="images/maso - galerie.jpg"
+                             alt="Čerstvě grilované maso" loading="lazy">
+                        <div class="gallery-overlay"><span>Maso z grilu</span></div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="images/Špízy - galerie.jpg"
+                             alt="Grilované špízy" loading="lazy">
+                        <div class="gallery-overlay"><span>Špízy</span></div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="images/maso, bramboraky - galerie.jpg"
+                             alt="Maso s bramboráky" loading="lazy">
+                        <div class="gallery-overlay"><span>Maso s bramboráky</span></div>
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="images/Zmrzliny - galerie.jpg"
+                             alt="Zmrzliny" loading="lazy">
+                        <div class="gallery-overlay"><span>Zmrzliny</span></div>
+                    </div>
+
+                    <!-- poslední fotka roztažená přes 2 sloupce -->
+                    <div class="gallery-item gallery-item--wide">
+                        <img src="images/zahradka 3 - galerie.jpg"
+                             alt="Pohled na zahrádku hospůdky Na Břetislavce" loading="lazy">
+                        <div class="gallery-overlay"><span>Zahrádka</span></div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- kontakt a mapa -->
+        <section class="contact" id="contact">
+            <div class="container">
+
+                <span class="section-label">Kde nás najdete</span>
+                <h2 class="section-title">Kontakt & Lokace</h2>
+
+                <div class="contact-grid">
+
+                    <div class="contact-info">
+
+                        <!-- otevírací doba, JS doplní badge otevřeno/zavřeno -->
+                        <div class="info-card">
+                            <h3 class="info-card-title">🕐 Otevírací doba</h3>
+                            <table class="hours-table" aria-label="Otevírací doba podniku">
+                                <tbody>
+                                    <tr class="hours-row hours-row--closed">
+                                        <td>Pondělí</td>
+                                        <td class="hours-value closed">Zavřeno</td>
+                                    </tr>
+                                    <tr class="hours-row">
+                                        <td>Úterý</td>
+                                        <td class="hours-value">14:00 – 22:00</td>
+                                    </tr>
+                                    <tr class="hours-row">
+                                        <td>Středa</td>
+                                        <td class="hours-value">14:00 – 22:00</td>
+                                    </tr>
+                                    <tr class="hours-row">
+                                        <td>Čtvrtek</td>
+                                        <td class="hours-value">14:00 – 22:00</td>
+                                    </tr>
+                                    <tr class="hours-row">
+                                        <td>Pátek</td>
+                                        <td class="hours-value">14:00 – 22:00</td>
+                                    </tr>
+                                    <tr class="hours-row hours-row--weekend">
+                                        <td>Sobota</td>
+                                        <td class="hours-value">12:00 – 22:00</td>
+                                    </tr>
+                                    <tr class="hours-row hours-row--weekend">
+                                        <td>Neděle</td>
+                                        <td class="hours-value">12:00 – 22:00</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            <p class="open-status" id="openStatus" aria-live="polite"></p>
+                        </div>
+
+                        <!-- adresa a odkazy na sociální sítě -->
+                        <div class="info-card">
+                            <h3 class="info-card-title">📍 Kde nás najdete</h3>
+                            <p class="address-text">
+                                Hostinec na Břetislavce<br>
+                                Praha – Dejvice
+                            </p>
+
+                            <div class="social-links">
+                                <a href="https://www.facebook.com/groups/845878991862619"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="social-link social-link--facebook">
+                                    <!-- inline SVG ikona Facebooku -->
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                         viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                    </svg>
+                                    Facebook skupina
+                                </a>
+
+                                <a href="https://www.firmy.cz/detail/13808483-hostinec-na-bretislavce-praha-dejvice.html"
+                                   target="_blank"
+                                   rel="noopener noreferrer"
+                                   class="social-link social-link--web">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                         viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                         stroke-width="2" stroke-linecap="round"
+                                         stroke-linejoin="round" aria-hidden="true">
+                                        <circle cx="12" cy="12" r="10"/>
+                                        <line x1="2" y1="12" x2="22" y2="12"/>
+                                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                                    </svg>
+                                    Firmy.cz profil
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- vložená Google Mapa -->
+                    <div class="contact-map">
+                        <iframe
+                            title="Mapa – Hostinec na Břetislavce, Praha-Dejvice"
+                            src="https://maps.google.com/maps?q=Hostinec+na+Bretislavce+Praha+Dejvice&output=embed&hl=cs&z=15"
+                            width="100%"
+                            height="100%"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                        ></iframe>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container">
+            <!-- aktuální rok doplní JavaScript -->
+            <p>&copy; <span id="currentYear"></span> Občerstvení na Břetislavce. Všechna práva vyhrazena.</p>
+            <p class="footer-sub">Praha – Dejvice | Rodinný podnik</p>
+        </div>
+    </footer>
+
+    <!-- tlačítko zpět nahoru, JS ho zobrazí po odscrollování -->
+    <button class="back-to-top" id="backToTop" aria-label="Zpět na začátek stránky">▲</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
